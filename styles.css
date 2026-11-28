@@ -4,6 +4,7 @@
 }
 
 body {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -12,7 +13,7 @@ body {
 .conteiner {
     width: 600px;
     height: 1218px;
-    position: relative;
+    position: absolute;
     left: center;
 
 }
@@ -31,14 +32,187 @@ body {
     
 }
 
-.linePos {
+.linePosHeader {
     position: absolute;
     top: 79px;
-    border: 0
+    left: 24px;
+}
+
+.lineHeader {
+    width: 552px;
+    height: 1px;
+    border: none;
+    background-color: #f3f3f3
+}
+
+.cards {
+    position: absolute;
+    width: 600px;
+    height: 1002px;
+    top: 80px;
+}
+
+.poppins-regular-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+}
+
+.title {
+    position: absolute;
+    width: 552px;
+    height: 48px;
+    left: 24px;
+    top: 20px;
+}
+
+.first_2_cards {
+    position: absolute;
+    width: 552px;
+    height: 436px;
+    top: 80px;
+    left: 24px;
+
+    display: flex;
 
 }
 
-.line {
+.cardRubicon {
+    position: absolute;
+    width: 276px;
+    height: 436px;
+    
+}
+
+.cardCamera {
+    position: absolute;
+    width: 276px;
+    height: 436px;
+    left: 276px;
+    
+}
+
+.name {
+    position: absolute;
+    width: 260px;
+    height: 30px;
+    top: 301px;
+    left: 8px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+
+}
+
+.sale {
+    position: absolute;
+    width: 259px;
+    height: 24px;
+    top: 332px;
+    left: 9px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    color: #489DFF;
+
+}
+
+.btn {
+    position: absolute;
+    width: 131px;
+    height: 48px;
+    top: 372px;
+    left: 6px;
+    border-radius: 7px;
+    padding: 16px 50px;
+    background-color: #489DFF;
+    color: #FFFFFF;
+
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 15px;
+    line-height: 16px;
+
+}
+
+.second_2_cards {
+    position: absolute;
     width: 552px;
-    border: 1px solid #f3f3f3
+    height: 436px;
+    top: 540px;
+    left: 24px;
+
+    display: flex;
+
+}
+
+.cardGenerator {
+    position: absolute;
+    width: 276px;
+    height: 436px;
+    
+}
+
+.cardCreator {
+    position: absolute;
+    width: 276px;
+    height: 436px;
+    left: 276px;
+    
+}
+
+.linePosFooter {
+    position: absolute;
+    top: 1001px;
+    left: 16px;
+}
+
+.lineFooter {
+    width: 568px;
+    height: 1px;
+    border: none;
+    background-color: #f3f3f3
+}
+
+.footer {
+    position: relative;
+    width: 600px;
+    height: 136px;
+    top: 1082px;
+}
+
+.footerBody {
+    position: absolute;
+    width: 552px;
+    height: 88px;
+    
+}
+
+.rights {
+    display: flex;
+    position: absolute;
+    width: 552px;
+    height: 20px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 20px;
+    align-content: center ;
+    
+}
+
+.questions {
+    position: absolute;
+    width: 552px;
+    height: 20px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 12px;
+    line-height: 20px;
 }
